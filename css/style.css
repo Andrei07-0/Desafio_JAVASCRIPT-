@@ -303,6 +303,46 @@ header nav a.active {
     box-shadow: 0 0 5px rgba(27, 53, 126, 0.5);
 }
 
+.contato-form .lgpd-notice {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 1rem;
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+}
+
+.contato-form .lgpd-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.contato-form .lgpd-group label {
+    margin: 0; 
+    font-weight: 400; 
+    font-size: 0.95rem;
+}
+
+.contato-form .lgpd-group label a {
+    color: var(--cor-principal);
+    text-decoration: underline;
+}
+
+.contato-form .lgpd-group input[type="checkbox"] {
+    width: auto; 
+    margin: 0;
+}
+
+
+.btn-enviar:disabled,
+.btn-enviar:disabled:hover {
+    background-color: #cccccc;
+    color: #666666;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
 /*footer*/
 
 footer {

@@ -54,7 +54,18 @@
                     <label for="mensagem">Mensagem:</label>
                     <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
 
-                    <button type="submit" class="btn-enviar">Enviar</button>
+                    <p class="lgpd-notice">Os dados serão mantidos em nossa base de dados, só enquanto for desejado por você. A qualquer momento, será possível editar ou remover tais dados.</p>
+
+                    <div class="lgpd-group">
+                        <input type="checkbox" id="termos" name="termos">
+                        <label for="termos">Sim. Li e concordo com os <a href="https://www.ford.com.br/politica-de-privacidade/" target="_blank">Termos e Condições</a>.</label>
+                    </div>
+
+                    <div class="lgpd-group">
+                        <input type="checkbox" id="novidades" name="novidades">
+                        <label for="novidades">Sim. Também quero receber descontos e novidades.</label>
+                    </div>
+                    <button type="submit" class="btn-enviar" id="btn-enviar" disabled>Enviar</button>
                 </form>
             </div>
         </div>
